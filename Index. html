@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 20 - Intro to JavaScript</title>
+</head>
+<body>
+  <h1>Day 20 - Hello, JavaScript!</h1>
+  <p>Open Console with F12 → Console tab to see my details.</p>
+  <p>Press F12, if you dey phone use Chrome → ⋮ → Desktop site, then F12 no go work — use computer for this one.</p>
+
+  <!-- Link JavaScript just before </body> -->
+  <script src="js/script.js"></script>
+</body>
+</html>
