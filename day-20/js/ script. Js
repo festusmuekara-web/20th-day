@@ -1,0 +1,35 @@
+// 1. First message - to confirm JavaScript is connected
+console.log("Hello, JavaScript!");
+
+// 2. Variables about me - const = will not change, let = can change
+const myName = "John Muekara Festus";
+let myAge = 22; // <-- Change to your real age
+const isStudent = true; // true = yes, I am still learning
+const myCity = "Port Harcourt";
+const mySkill = "Frontend Developer";
+
+// 3. Check data types with typeof
+console.log(typeof myName);    // string
+console.log(typeof myAge);     // number
+console.log(typeof isStudent); // boolean
+console.log(typeof myCity);    // string
+
+// 4. Join text + variables with template literal (backticks ` `)
+const message = `My name is ${myName}, I am ${myAge} years old, I live in ${myCity} and I am learning to be a ${mySkill}.`;
+console.log(message);
+
+// 5. Maths - +, -, *, /, %
+// Year you were born = current year - age
+const currentYear = 2026;
+const birthYear = currentYear - myAge;
+console.log(`I was born in ${birthYear}`);
+
+// More maths examples
+console.log(`Next year I will be ${myAge + 1}`);
+console.log(`My age x 2 = ${myAge * 2}`);
+console.log(`My age divided by 2 = ${myAge / 2}`);
+console.log(`My age remainder when divided by 5 = ${myAge % 5}`);
+
+// 6. Change a let variable - this is why we used let for age
+myAge = myAge + 1;
+console.log(`After my next birthday, I will be ${myAge}`);
